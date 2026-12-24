@@ -1,0 +1,107 @@
+{
+    "STU002": {
+        "name": "Emma Johnson",
+        "age": 17,
+        "marks": 92,
+        "email": "emma.johnson@example.com",
+        "course": "Mathematics"
+    },
+    "STU003": {
+        "name": "Liam Williams",
+        "age": 18,
+        "marks": 76,
+        "email": "liam.williams@example.com",
+        "course": "Computer Science"
+    },
+    "STU004": {
+        "name": "Sophia Brown",
+        "age": 16,
+        "marks": 95,
+        "email": "sophia.brown@example.com",
+        "course": "Science"
+    },
+    "STU005": {
+        "name": "Noah Davis",
+        "age": 17,
+        "marks": 84,
+        "email": "noah.davis@example.com",
+        "course": "Mathematics"
+    },
+    "STU006": {
+        "name": "Olivia Miller",
+        "age": 16,
+        "marks": 81,
+        "email": "olivia.miller@example.com",
+        "course": "Science"
+    },
+    "STU007": {
+        "name": "Elijah Wilson",
+        "age": 18,
+        "marks": 90,
+        "email": "elijah.wilson@example.com",
+        "course": "Computer Science"
+    },
+    "STU008": {
+        "name": "Ava Moore",
+        "age": 17,
+        "marks": 73,
+        "email": "ava.moore@example.com",
+        "course": "English"
+    },
+    "STU009": {
+        "name": "Lucas Taylor",
+        "age": 15,
+        "marks": 87,
+        "email": "lucas.taylor@example.com",
+        "course": "Mathematics"
+    },
+    "STU010": {
+        "name": "Mia Anderson",
+        "age": 16,
+        "marks": 94,
+        "email": "mia.anderson@example.com",
+        "course": "English"
+    },
+    "STU011": {
+        "name": "Ethan Thomas",
+        "age": 15,
+        "marks": 79,
+        "email": "ethan.thomas@example.com",
+        "course": "Science"
+    },
+    "STU012": {
+        "name": "Isabella Jackson",
+        "age": 17,
+        "marks": 91,
+        "email": "isabella.jackson@example.com",
+        "course": "Computer Science"
+    },
+    "STU013": {
+        "name": "James White",
+        "age": 18,
+        "marks": 86,
+        "email": "james.white@example.com",
+        "course": "Mathematics"
+    },
+    "STU014": {
+        "name": "Amelia Harris",
+        "age": 16,
+        "marks": 97,
+        "email": "amelia.harris@example.com",
+        "course": "Science"
+    },
+    "STU015": {
+        "name": "Henry Martin",
+        "age": 15,
+        "marks": 82,
+        "email": "henry.martin@example.com",
+        "course": "English"
+    },
+    "STU0016": {
+        "name": "Raja Babu",
+        "age": 32,
+        "course": "Python",
+        "email": "python@example.com",
+        "marks": 99
+    }
+}
