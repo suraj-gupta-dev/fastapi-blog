@@ -2,7 +2,9 @@
     "cSpell.words": [
         "autoflush",
         "blogdb",
+        "exif",
         "psycopg",
+        "pwdlib",
         "selectinload",
         "sessionmaker",
         "studentdb"

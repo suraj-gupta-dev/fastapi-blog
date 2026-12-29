@@ -1,14 +1,10 @@
-from environs import Env
+from config import settings
 
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker, create_async_engine
 from sqlalchemy.orm import DeclarativeBase
 
-env = Env()
-env.read_env()
 
-DATABASE_URL = env("DATABASE_URL")
-
-engine = create_async_engine(DATABASE_URL)
+engine = create_async_engine(settings.database_url)
 
 AsyncSessionLocal = async_sessionmaker(
     bind=engine,
